@@ -1,0 +1,37 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+.cache/
+.vite/
+.parcel-cache/
+.next/
+out/
+coverage/
+
+# Local environment variables
+.env
+.env.*        # catches .env.local, .env.development, etc.
+config.env
+config.env.*  # in case your server uses config.env
+
+# IDE/editor junk
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+Thumbs.db
+
+# Logs
+*.log
+logs/
