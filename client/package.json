@@ -4,10 +4,14 @@
   "version": "1.2.0",
   "type": "module",
   "scripts": {
+    "predev": "npm run task format && npm run task lint && npm run scss",
     "dev": "vite",
+    "prebuild": "npm run task clean && npm run task format && npm run task lint && npm run scss && npm run task images",
     "build": "vite build",
+    "postbuild": "npm run task brotli",
     "preview": "vite preview --open",
-    "task": "node tools/tasks.mjs"
+    "task": "node tools/tasks.mjs",
+    "scss": "npm run task css-to-scss"
   },
   "dependencies": {
     "bootstrap": "^5.3.3",
@@ -18,6 +22,12 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^9.35.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "postcss": "^8.5.6",
+    "postcss-scss": "^4.0.9",
+    "prettier": "^3.6.2",
     "vite": "^5.4.8"
   }
 }

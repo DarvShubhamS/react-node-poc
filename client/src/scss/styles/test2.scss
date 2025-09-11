@@ -1,0 +1,154 @@
+// Auto-converted from styles/test2.css
+@import "variables";
+@import "mixins";
+
+/*
+ * test-suite.css
+ */
+
+/*
+ * 1. CSS Variables
+ */
+
+/*
+ * 2. Basic Selectors (Type, Class, ID)
+ */
+
+/*
+ * 3. Grouped Selectors
+ */
+
+/*
+ * 4. Descendant & Child Selectors
+ */
+
+/*
+ * 5. Sibling Selectors
+ */
+
+/*
+ * 6. Pseudo-classes & Compound Selectors
+ */
+
+/*
+ * 7. Deeply Nested Selectors
+ */
+
+/*
+ * 8. Pseudo-elements
+ */
+
+/*
+ * 9. Complex Grouped & Pseudo Selectors
+ */
+
+/*
+ * 10. @media Queries
+ */
+
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding: 0 1rem;
+  }
+  .navbar .nav-menu {
+    display: none;
+    .nav-item {
+      display: block;
+      width: 100%;
+    }
+  }
+}
+
+a {
+  color: $primary-color;
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+h1,
+  h2,
+  h3 {
+  color: #333;
+  margin-bottom: 0.5em;
+}
+
+body {
+  font-family: sans-serif;
+  font-size: $font-size-base;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: $border-radius;
+  &.btn-primary {
+    background-color: $primary-color;
+    color: white;
+  }
+  &.btn-primary:hover {
+    background-color: #0056b3;
+  }
+}
+
+input,
+  button {
+  font-family: inherit;
+  &[type="text"]:focus {
+    border-color: $primary-color;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+  }
+}
+
+.container {
+  width: 960px;
+  margin: 0 auto;
+}
+
+#main-header {
+  background-color: #f8f9fa;
+  padding: 1rem;
+}
+
+.alert::before {
+  content: "⚠️ ";
+  font-weight: bold;
+}
+
+textarea:focus {
+  border-color: $primary-color;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  outline: none;
+}
+
+ul li:last-child {
+  margin-bottom: 0;
+}
+
+.card .card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.card > .card-body {
+  padding: 1rem;
+}
+
+.navbar .nav-menu .nav-item {
+  list-style: none;
+  display: inline-block;
+  .nav-link {
+    display: block;
+    padding: 1rem;
+    &:hover {
+      background-color: #eee;
+    }
+  }
+}
+
+.alert.alert-success::before {
+  content: "✅ ";
+}

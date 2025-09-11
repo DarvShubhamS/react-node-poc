@@ -1,0 +1,263 @@
+/* Root Variables */
+:root {
+  --brand: #0d6efd;
+  --ink: #1a1a1a;
+  --muted: #6c757d;
+  --radius: 6px;
+  --transition: all 0.2s ease-in-out;
+  --bg: #f8f9fa;
+}
+
+/* Global Reset */
+a {
+  text-decoration: none;
+  color: var(--brand);
+  transition: var(--transition);
+}
+a:hover {
+  color: darkblue;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+.grid-2 {
+  grid-template-columns: 1fr 1fr;
+}
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+.navbar .brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--brand);
+}
+.navbar .menu {
+  display: flex;
+  gap: 1rem;
+}
+.navbar .menu .item {
+  position: relative;
+  cursor: pointer;
+}
+.navbar .menu .item.active {
+  color: var(--brand);
+}
+.navbar .menu .item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background: var(--brand);
+  opacity: 0;
+  transition: var(--transition);
+}
+.navbar .menu .item:hover::after {
+  opacity: 1;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #0d6efd22, #0d6efd08);
+}
+.hero .content {
+  max-width: 600px;
+  text-align: center;
+}
+.hero .content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.hero .content p {
+  font-size: 1.25rem;
+  color: var(--muted);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  background: var(--brand);
+  color: white;
+  font-weight: 500;
+  transition: var(--transition);
+}
+.btn:hover {
+  background: darkblue;
+}
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--brand);
+  color: var(--brand);
+}
+.btn-outline:hover {
+  background: var(--brand);
+  color: white;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card .header {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  font-weight: bold;
+}
+.card .body {
+  padding: 1rem;
+  color: var(--muted);
+}
+.card .footer {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #eee;
+  text-align: right;
+}
+
+/* Forms */
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  border: 1px solid #ddd;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--brand);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+}
+
+/* Alerts */
+.alert {
+  padding: 1rem;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+.alert.info {
+  background: #e7f1ff;
+  border: 1px solid #b6d4fe;
+  color: #084298;
+}
+.alert.success {
+  background: #d1e7dd;
+  border: 1px solid #badbcc;
+  color: #0f5132;
+}
+.alert.error {
+  background: #f8d7da;
+  border: 1px solid #f5c2c7;
+  color: #842029;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out both;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Utilities */
+.text-center {
+  text-align: center;
+}
+.text-right {
+  text-align: right;
+}
+.text-muted {
+  color: var(--muted);
+}
+.mt-1 {
+  margin-top: 0.25rem;
+}
+.mt-2 {
+  margin-top: 0.5rem;
+}
+.mt-3 {
+  margin-top: 1rem;
+}
+.p-1 {
+  padding: 0.25rem;
+}
+.p-2 {
+  padding: 0.5rem;
+}
+.p-3 {
+  padding: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .hero .content h1 {
+    font-size: 2rem;
+  }
+}

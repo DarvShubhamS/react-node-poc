@@ -1,0 +1,58 @@
+// Auto-converted from index.css
+@import "variables";
+@import "mixins";
+
+a {
+  text-decoration: none;
+}
+
+html,
+  body,
+  #root {
+  height: 100%;
+}
+
+body {
+  background: $bg;
+  color: $ink;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  border: 1px solid #eef2f7;
+}
+
+.hero-blob {
+  position: absolute;
+  inset: auto -20% -30% auto;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(13, 110, 253, 0.18),
+    rgba(13, 110, 253, 0)
+  );
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.badge-glow {
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.15);
+}
+
+.shadow-soft {
+  box-shadow: 0 8px 30px rgba(11, 19, 36, 0.06);
+}
+
+.btn-rounded {
+  border-radius: 999px;
+}
+
+.navbar-blur {
+  backdrop-filter: saturate(180%) blur(10px);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.container-narrow {
+  max-width: 1000px;
+}
